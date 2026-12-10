@@ -1,6 +1,6 @@
 # AFTERFORM — Architectural Lighting
 
-A fictional architectural lighting storefront, adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
+A fictional architectural lighting storefront concept project, adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
 
 **Live demo:** https://afterform-website-zyberlane.vercel.app
 
